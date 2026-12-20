@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "date": "2026-12-21",
+    "format": "番号つきおすすめ（ノート風）",
+    "layouts": [
+      "photo",
+      "numbered",
+      "editorial",
+      "numbered",
+      "editorial",
+      "cta"
+    ],
+    "photos": [
+      "https://www.pakutaso.com/20210957263post-36805.html",
+      "https://www.pakutaso.com/20170738185post-12338.html",
+      "https://www.pakutaso.com/20210932249post-36516.html",
+      "https://www.pakutaso.com/20230840236post-46770.html",
+      "https://www.pakutaso.com/20230552130post-46769.html"
+    ],
+    "topic": "HHKBとMac M4（自腹・使用感）"
+  }
+]
