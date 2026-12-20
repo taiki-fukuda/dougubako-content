@@ -14,6 +14,12 @@ Each slide is a dict with "layout" and "theme" (default "cream") plus layout fie
   steps      title, steps (list of str or (str, str)), note
   checklist  title, items (list[str]), note
   cta        question, sub, handle, source
+  --- photo layouts (image = path to a JPEG/PNG; use free photos, see scripts/photos.py) ---
+  photo      image, kicker, title, sub, pos ("bottom" | "top")          full-bleed photo cover
+  catalog    image, brand, name, price, desc, tag                       photo on top, info card below
+  callout    image, title, labels [{"x","y","name","text"}]             labelled boxes on a desk photo
+  editorial  image, point, head, caption, body                          magazine: rounded photo + colour band
+  numbered   num, title_en, title, image, desc                          "01 Goodnotes" notebook style
 
 Themes: cream (default), dark, orange.  Use at least 3 different layouts and
 2 different themes in one post; never repeat the same layout on neighbouring slides.
@@ -21,12 +27,33 @@ Output: <out_dir>/1.jpg ... N.jpg (1080x1350).
 """
 import math
 import os
+import shutil
+import subprocess
 
 import cairocffi as cairo
 from PIL import Image
 
 W, H = 1080, 1350
 FONT = "Noto Sans CJK JP"
+HAND = "Klee One"   # handwriting-like font for photo layouts (installed from reels/public/fonts)
+
+
+def _install_fonts():
+    src = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "reels", "public", "fonts")
+    dst = os.path.expanduser("~/.local/share/fonts")
+    if not os.path.isdir(src):
+        return
+    os.makedirs(dst, exist_ok=True)
+    new = False
+    for f in os.listdir(src):
+        if f.endswith(".ttf") and not os.path.exists(os.path.join(dst, f)):
+            shutil.copy(os.path.join(src, f), dst)
+            new = True
+    if new:
+        subprocess.run(["fc-cache", "-f"], capture_output=True)
+
+
+_install_fonts()
 PAD = 80
 
 THEMES = {
@@ -43,8 +70,8 @@ def rgb(t):
     return tuple(v / 255 for v in t)
 
 
-def setf(c, size, bold=True):
-    c.select_font_face(FONT, cairo.FONT_SLANT_NORMAL,
+def setf(c, size, bold=True, face=None):
+    c.select_font_face(face or FONT, cairo.FONT_SLANT_NORMAL,
                        cairo.FONT_WEIGHT_BOLD if bold else cairo.FONT_WEIGHT_NORMAL)
     c.set_font_size(size)
 
@@ -285,7 +312,164 @@ def cta(c, th, d):
         text(c, d["source"], PAD, H - 130, 28, th["muted"], False)
 
 
-LAYOUTS = dict(cover=cover, statement=statement, stat=stat, compare=compare,
+# ---------------------------------------------------------------- photo helpers
+def photo(c, path, x, y, w, h, r=0, focus=(0.5, 0.5)):
+    """Draw an image cover-cropped into the box (optionally rounded)."""
+    from PIL import Image as PI
+    im = PI.open(path).convert("RGB")
+    sw, sh = im.size
+    scale = max(w / sw, h / sh)
+    nw, nh = int(sw * scale + 1), int(sh * scale + 1)
+    im = im.resize((nw, nh), PI.LANCZOS)
+    ox = int((nw - w) * focus[0])
+    oy = int((nh - h) * focus[1])
+    im = im.crop((ox, oy, ox + int(w), oy + int(h)))
+    tmp = "/tmp/_photo.png"
+    im.save(tmp)
+    img = cairo.ImageSurface.create_from_png(tmp)
+    c.save()
+    if r:
+        c.new_sub_path()
+        c.arc(x + w - r, y + r, r, -math.pi / 2, 0)
+        c.arc(x + w - r, y + h - r, r, 0, math.pi / 2)
+        c.arc(x + r, y + h - r, r, math.pi / 2, math.pi)
+        c.arc(x + r, y + r, r, math.pi, 3 * math.pi / 2)
+        c.close_path()
+    else:
+        c.rectangle(x, y, w, h)
+    c.clip()
+    c.set_source_surface(img, x, y)
+    c.paint()
+    c.restore()
+
+
+def shade(c, y0, y1, a0, a1):
+    g = cairo.LinearGradient(0, y0, 0, y1)
+    g.add_color_stop_rgba(0, 0, 0, 0, a0)
+    g.add_color_stop_rgba(1, 0, 0, 0, a1)
+    c.rectangle(0, y0, W, y1 - y0)
+    c.set_source(g)
+    c.fill()
+
+
+def htext(c, s, x, y, size, color, align="left"):
+    """Handwriting-like text (no overflow assert; caller keeps it short)."""
+    setf(c, size, False, HAND)
+    c.set_source_rgb(*rgb(color))
+    w = c.text_extents(s)[4]
+    if align == "center":
+        x -= w / 2
+    c.move_to(x, y)
+    c.show_text(s)
+    return w
+
+
+WHITE, INK = (0xFF, 0xFF, 0xFF), (0x24, 0x2A, 0x33)
+
+
+def photo_cover(c, th, d):
+    photo(c, d["image"], 0, 0, W, H, focus=tuple(d.get("focus", (0.5, 0.5))))
+    top = d.get("pos", "bottom") == "top"
+    if top:
+        shade(c, 0, 760, 0.72, 0.0)
+        shade(c, H - 200, H, 0.0, 0.5)
+        y = 200
+    else:
+        shade(c, H - 820, H, 0.0, 0.78)
+        y = H - 560
+    if d.get("kicker"):
+        text(c, d["kicker"], PAD, y, 40, th["accent"])
+        y += 90
+    for ln in wrap(c, d["title"], 92, True, W - 2 * PAD):
+        text(c, ln, PAD, y, 92, WHITE)
+        y += 118
+    if d.get("sub"):
+        para(c, d["sub"], PAD, y + 10, 38, WHITE, False)
+
+
+def catalog(c, th, d):
+    photo(c, d["image"], 0, 0, W, 690, focus=tuple(d.get("focus", (0.5, 0.5))))
+    rrect(c, 0, 650, W, H - 650, 40, (0xFF, 0xFF, 0xFF))
+    y = 760
+    if d.get("brand"):
+        text(c, d["brand"], PAD, y, 32, (0x6B, 0x6F, 0x76), False)
+        y += 70
+    for ln in wrap(c, d["name"], 60, True, W - 2 * PAD):
+        text(c, ln, PAD, y, 60, INK)
+        y += 78
+    if d.get("price"):
+        text(c, d["price"], PAD, y, 34, th["accent"])
+        y += 70
+    else:
+        y += 16
+    para(c, d.get("desc", ""), PAD, y, 34, (0x44, 0x48, 0x50), False, W - 2 * PAD, 1.6)
+    if d.get("tag"):
+        tw_ = tw(c, d["tag"], 28, True)
+        rrect(c, W - PAD - tw_ - 40, 40, tw_ + 40, 56, 28, (0x24, 0x2A, 0x33))
+        text(c, d["tag"], W - PAD - tw_ - 20, 78, 28, WHITE)
+
+
+def callout(c, th, d):
+    photo(c, d["image"], 0, 0, W, H, focus=tuple(d.get("focus", (0.5, 0.5))))
+    shade(c, 0, 300, 0.55, 0.0)
+    shade(c, H - 200, H, 0.0, 0.55)
+    if d.get("title"):
+        text(c, d["title"], PAD, 150, 56, WHITE)
+    for lb in d["labels"]:
+        x, y = lb["x"], lb["y"]
+        nw = max(tw(c, lb["name"], 30, True), 200) + 40
+        lines = wrap(c, lb.get("text", ""), 26, False, max(nw - 40, 360))
+        bw = max(nw, max([tw(c, l, 26, False) for l in lines] + [0]) + 40)
+        x = min(x, W - 40 - bw)
+        rrect(c, x, y, bw, 58, 6, (0x1E, 0x23, 0x2B))
+        text(c, lb["name"], x + 20, y + 41, 30, WHITE)
+        if lines:
+            bh = 26 * 1.55 * len(lines) + 30
+            c.set_source_rgba(1, 1, 1, 0.94)
+            c.rectangle(x, y + 58, bw, bh)
+            c.fill()
+            yy = y + 58 + 42
+            for l in lines:
+                text(c, l, x + 20, yy, 26, INK, False)
+                yy += 26 * 1.55
+
+
+def editorial(c, th, d):
+    band = th["accent"]
+    c.set_source_rgb(*rgb(th["bg"]))
+    c.paint()
+    if d.get("point"):
+        pw = tw(c, d["point"], 26, True) + 40
+        rrect(c, W / 2 - pw / 2, 70, pw, 48, 24, band)
+        text(c, d["point"], W / 2, 104, 26, th["bg"], True, "center")
+    text(c, d["head"], W / 2, 190, 52, th["fg"], True, "center")
+    photo(c, d["image"], PAD, 240, W - 2 * PAD, 620, r=36, focus=tuple(d.get("focus", (0.5, 0.5))))
+    c.set_source_rgb(*rgb(band))
+    c.rectangle(0, 900, W, H - 900)
+    c.fill()
+    cw = tw(c, d.get("caption", ""), 34, True) + 36
+    rrect(c, PAD, 930, cw, 60, 8, th["bg"])
+    text(c, d.get("caption", ""), PAD + 18, 972, 34, th["fg"])
+    para(c, d.get("body", ""), PAD, 1060, 34, th["bg"], False, W - 2 * PAD, 1.6)
+
+
+def numbered(c, th, d):
+    photo(c, d["image"], 0, 0, W, H, focus=tuple(d.get("focus", (0.5, 0.5))))
+    c.set_source_rgba(*rgb(th["bg"]), 0.55)
+    c.paint()
+    circle(c, PAD + 40, 110, 40, th["accent"])
+    text(c, d.get("num", "01"), PAD + 40, 126, 36, WHITE, True, "center")
+    if d.get("title"):
+        text(c, d["title"], W / 2, 220, 34, th["fg"], False, "center")
+    htext(c, d.get("title_en", ""), W / 2, 360, 108, th["fg"], "center")
+    if d.get("card"):
+        photo(c, d["card"], 150, 430, W - 300, 560, r=28)
+    if d.get("desc"):
+        para(c, d["desc"], PAD + 20, 1090, 32, th["fg"], False, W - 2 * PAD - 40, 1.6)
+
+
+LAYOUTS = dict(photo=photo_cover, catalog=catalog, callout=callout, editorial=editorial, numbered=numbered,
+               cover=cover, statement=statement, stat=stat, compare=compare,
                code=code, steps=steps, checklist=checklist, cta=cta)
 
 
@@ -302,7 +486,10 @@ def render(out_dir, slides):
         c.set_source_rgb(*rgb(th["bg"]))
         c.paint()
         LAYOUTS[d["layout"]](c, th, d)
-        footer(c, th, n, total)
+        if d["layout"] in ("photo", "callout"):
+            footer(c, THEMES["dark"], n, total)
+        else:
+            footer(c, th, n, total)
         png = f"/tmp/_slide{n}.png"
         surf.write_to_png(png)
         Image.open(png).convert("RGB").save(os.path.join(out_dir, f"{n}.jpg"), quality=92)

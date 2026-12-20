@@ -1,0 +1,22 @@
+{
+  "bgm": "mixkit-257.mp3",
+  "bgmVol": 0.45,
+  "hand": "klee",
+  "theme": {"accent": "#FFE066", "mark": "#FF5A36"},
+  "series": {"text": "在宅デスク見直し", "tag": "#02"},
+  "scenes": [
+    {"type": "clip", "src": "work/d1.mp4", "dur": 3.0, "cut": "none", "zoom": 0.06,
+     "texts": [{"style": "type", "variant": "search", "lines": [["在宅 夕方 肩が重い"]], "top": 470, "size": 54}]},
+    {"type": "clip", "src": "work/d2.mp4", "dur": 3.0, "cut": "punch",
+     "texts": [{"style": "hand", "variant": "ink", "lines": [["まず見るのは3つ"], [{"t": "画面の高さ", "hl": true}, "から"]], "top": 420, "size": 72}]},
+    {"type": "clip", "src": "work/d3.mp4", "dur": 2.6, "cut": "whip",
+     "texts": [{"style": "label", "lines": [["② ", {"t": "手首", "hl": true}, "の角度"], ["反ってたら要注意"]], "top": 460}]},
+    {"type": "clip", "src": "work/d4.mp4", "dur": 2.6, "cut": "flash",
+     "texts": [{"style": "pop", "lines": [["③ 机の上の"], [{"t": "物を減らす", "hl": true}]], "top": 430}]},
+    {"type": "list", "bg": "work/d5.mp4", "dur": 4.2, "cut": "punch",
+     "title": ["見直す", {"t": "3つ", "hl": true}],
+     "items": [["画面は", {"t": "目の高さ", "hl": true}], ["手首は", {"t": "まっすぐ", "hl": true}], ["机の上は", {"t": "広く", "hl": true}]]},
+    {"type": "clip", "src": "work/d6.mp4", "dur": 3.0, "cut": "punch", "cta": "comment",
+     "texts": [{"style": "hand", "variant": "white", "lines": [["どれから", {"t": "やる？", "hl": true}], ["コメントで教えて"]], "top": 430, "size": 76}]}
+  ]
+}

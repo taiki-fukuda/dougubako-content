@@ -8,3 +8,9 @@
 - 手動テスト：Actions → Instagram publish → Run workflow（mode = check でトークン確認のみ）
 
 アクセストークンはリポジトリのシークレット `IG_ACCESS_TOKEN` にだけ保存しています。
+
+## リール（毎日 19:00）
+
+- `queue/YYYY-MM-DD-reel/post.json` … `{"caption": "...", "video": "reel.mp4"}`、同じフォルダに `reel.mp4`（1080×1920）
+- 作り方は `reels/README.md`、型と守ることは `FORMATS.md`
+- 手動テスト：Run workflow で kind = reel
