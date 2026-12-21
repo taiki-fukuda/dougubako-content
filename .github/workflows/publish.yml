@@ -36,6 +36,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # 待たされた実行でも最新の published.json を見て、二重投稿を防ぐ
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -45,7 +47,10 @@ jobs:
         run: |
           MODE="${{ github.event_name == 'schedule' && 'publish' || inputs.mode }}"
           KIND="${{ github.event_name == 'schedule' && (github.event.schedule == '0 10 * * *' && 'reel' || 'carousel') || inputs.kind }}"
-          python scripts/publish.py "$MODE" "${{ inputs.date }}" "$KIND"
+          DATE="${{ inputs.date }}"
+          # 定時実行は数時間遅れることがある。日本時間の正午より前に動いた分は前日分として扱う
+          if [ "${{ github.event_name }}" = "schedule" ]; then DATE="$(TZ=Asia/Tokyo date -d '12 hours ago' +%F)"; fi
+          python scripts/publish.py "$MODE" "$DATE" "$KIND"
       - name: Record published marker
         if: success()
         run: |
