@@ -1,0 +1,22 @@
+{
+  "bgm": "mixkit-235.mp3",
+  "bgmVol": 0.45,
+  "hand": "yomogi",
+  "theme": {"accent": "#7CF2C9", "mark": "#2F6BFF"},
+  "series": {"text": "仕事納め前のPC掃除"},
+  "scenes": [
+    {"type": "clip", "src": "work/e1.mp4", "dur": 3.0, "cut": "none", "zoom": 0.07,
+     "texts": [{"style": "type", "variant": "search", "lines": [["仕事納め PC 片付け"]], "top": 500, "size": 58}]},
+    {"type": "clip", "src": "work/e2.mp4", "dur": 3.2, "cut": "punch",
+     "texts": [{"style": "label", "lines": [["① ", {"t": "ダウンロード", "hl": true}], ["「とりあえず保存」を一掃"]], "top": 440}]},
+    {"type": "clip", "src": "work/e3.mp4", "dur": 3.2, "cut": "whip",
+     "texts": [{"style": "label", "lines": [["② ブラウザの", {"t": "拡張機能", "hl": true}], ["使ってないのは消す"]], "top": 440}]},
+    {"type": "clip", "src": "work/e4.mp4", "dur": 3.4, "cut": "flash",
+     "texts": [{"style": "label", "lines": [["③ ", {"t": "バックアップ", "hl": true}], ["戻せるか1個だけ試す"]], "top": 440}]},
+    {"type": "list", "bg": "work/e5.mp4", "dur": 4.2, "cut": "punch",
+     "title": ["年内に", {"t": "3つ", "hl": true}],
+     "items": [[{"t": "ダウンロード", "hl": true}, "を空に"], ["いらない", {"t": "拡張機能", "hl": true}, "削除"], [{"t": "バックアップ", "hl": true}, "を確認"]]},
+    {"type": "clip", "src": "work/e6.mp4", "dur": 3.0, "cut": "punch", "cta": "save", "dim": 0.38,
+     "texts": [{"style": "hand", "variant": "white", "lines": [["仕事納めの日に"], [{"t": "保存", "hl": true}, "して見返して"]], "top": 450, "size": 82}]}
+  ]
+}
