@@ -1,0 +1,29 @@
+{
+  "bgm": "mixkit-282.mp3",
+  "bgmVol": 0.45,
+  "hand": "yomogi",
+  "theme": {"accent": "#7CF0C8", "mark": "#FF4D8D"},
+  "series": {"text": "在宅デスク見直し", "tag": "#03"},
+  "scenes": [
+    {"type": "clip", "src": "work/c1.mp4", "dur": 3.0, "cut": "none", "zoom": 0.06,
+     "texts": [{"style": "label", "lines": [["ノートPCに", {"t": "直打ち", "hl": true}], ["まだ続ける？"]], "top": 470}]},
+    {"type": "clip", "src": "work/c2.mp4", "dur": 3.0, "cut": "punch",
+     "texts": [{"style": "pop", "lines": [["手首が"], [{"t": "縮こまる", "hl": true}]], "top": 430}]},
+    {"type": "clip", "src": "work/c3.mp4", "dur": 3.0, "cut": "whip",
+     "texts": [{"style": "pop", "lines": [["画面が低くて"], [{"t": "首が前", "hl": true}, "に出る"]], "top": 430},
+               {"style": "sub", "lines": [["夕方の肩こりの原因になりがち"]], "at": 1.2}]},
+    {"type": "split", "dur": 4.0, "cut": "flash", "badge": "VS",
+     "top": {"src": "work/s1.mp4", "label": "直打ち"},
+     "bottom": {"src": "work/s2.mp4", "label": "外付け"}},
+    {"type": "clip", "src": "work/c5.mp4", "dur": 3.4, "cut": "punch",
+     "texts": [{"style": "label", "lines": [["スタンドで", {"t": "目の高さ", "hl": true}, "へ"], ["打つ台は別にする"]], "top": 450},
+               {"style": "sub", "lines": [["姿勢の逃げ場ができる"]], "at": 1.4}]},
+    {"type": "table", "bg": "work/c2.mp4", "dur": 4.6, "cut": "punch",
+     "title": ["姿勢の", {"t": "差", "hl": true}],
+     "cols": ["直打ち", "分離"],
+     "rows": [["画面", "低い", "◎"], ["首", "前に出る", "◎"], ["手首", "窮屈", "◎"]]},
+    {"type": "clip", "src": "work/c7.mp4", "dur": 3.2, "cut": "punch", "cta": "save",
+     "texts": [{"style": "pop", "lines": [["年末のうちに"], [{"t": "見直そう", "hl": true}]], "top": 430},
+               {"style": "sub", "lines": [["あとで見返せるよう保存してね"]], "at": 1.2}]}
+  ]
+}
