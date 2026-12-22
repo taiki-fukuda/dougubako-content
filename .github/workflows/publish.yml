@@ -1,9 +1,7 @@
 name: Instagram publish
 
 on:
-  schedule:
-    - cron: "0 12 * * *"   # 21:00 JST every day: carousel (queue/DATE)
-    - cron: "0 10 * * *"   # 19:00 JST every day: reel (queue/DATE-reel)
+  # 定時実行は数時間遅れるため使わない。19:00(リール)と21:00(月水金のカルーセル)に Claude のスケジュールタスクが起動する
   workflow_dispatch:
     inputs:
       mode:

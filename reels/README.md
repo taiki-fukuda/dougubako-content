@@ -30,6 +30,6 @@ Chrome が無い環境では `--browser-executable=$(ls -d /opt/pw-browsers/chro
 - `bgm`：`public/bgm/` のファイル名（Mixkit の無料曲）。前日と違う曲にする
 - `cta`：最後の場面のアイコン（save / comment / follow）
 
-出来た動画は `queue/YYYY-MM-DD-reel/reel.mp4` と `post.json`（`{"caption": "...", "video": "reel.mp4"}`）に置くと、19:00（日本時間）に GitHub Actions が投稿する。
+出来た動画は `queue/YYYY-MM-DD-reel/reel.mp4` と `post.json`（`{"caption": "...", "video": "reel.mp4"}`）に置くと、19:00（日本時間）に Claude のスケジュールタスクが publish ワークフローを起動して投稿する。
 
 素材のライセンス：Mixkit（映像・曲・効果音）https://mixkit.co/license/ 、書体は SIL Open Font License（Google Fonts）。

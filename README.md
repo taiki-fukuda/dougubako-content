@@ -4,7 +4,7 @@
 
 - `queue/YYYY-MM-DD/post.json` … 本文（caption）と画像のファイル名（slides）
 - `queue/YYYY-MM-DD/1.jpg` … カルーセルの画像（JPEG、1080×1350 推奨、全枚同じ比率）
-- 毎日 21:00（日本時間）に GitHub Actions がその日の分を投稿し、`published.json` を残します
+- 投稿は Claude のスケジュールタスクが publish ワークフローを起動して行います（リール毎日19:00、カルーセル月・水・金21:00。GitHub の定時実行は遅れるため使いません）。投稿後は `published.json` が残ります
 - 手動テスト：Actions → Instagram publish → Run workflow（mode = check でトークン確認のみ）
 
 アクセストークンはリポジトリのシークレット `IG_ACCESS_TOKEN` にだけ保存しています。
