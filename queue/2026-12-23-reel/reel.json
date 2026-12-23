@@ -1,0 +1,244 @@
+{
+ "bgm": "mixkit-301.mp3",
+ "bgmVol": 0.45,
+ "hand": "klee",
+ "theme": {
+  "accent": "#8FD3FF",
+  "mark": "#FF7A1A"
+ },
+ "series": {
+  "text": "1分でAI活用",
+  "tag": "#01"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "work/e1.mp4",
+   "dur": 3.0,
+   "cut": "none",
+   "zoom": 0.06,
+   "texts": [
+    {
+     "style": "hand",
+     "variant": "white",
+     "lines": [
+      [
+       "AIのコード回答"
+      ],
+      [
+       {
+        "t": "ふわっと",
+        "hl": true
+       },
+       "してない？"
+      ]
+     ],
+     "top": 440,
+     "size": 88
+    }
+   ],
+   "dim": 0.35
+  },
+  {
+   "type": "clip",
+   "src": "work/e2.mp4",
+   "dur": 2.8,
+   "cut": "punch",
+   "dim": 0.15,
+   "texts": [
+    {
+     "style": "hand",
+     "variant": "ink",
+     "lines": [
+      [
+       "渡してる情報が"
+      ],
+      [
+       {
+        "t": "足りない",
+        "hl": true
+       },
+       "かも"
+      ]
+     ],
+     "top": 1080,
+     "size": 76
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/e3.mp4",
+   "dur": 3.4,
+   "cut": "whip",
+   "texts": [
+    {
+     "style": "type",
+     "variant": "terminal",
+     "lines": [
+      [
+       "① ",
+       {
+        "t": "環境",
+        "hl": true
+       }
+      ],
+      [
+       "言語・版・OS"
+      ]
+     ],
+     "top": 440,
+     "size": 60
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "これが無いと一般論になりがち"
+      ]
+     ],
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/e4.mp4",
+   "dur": 3.6,
+   "cut": "flash",
+   "dim": 0.2,
+   "texts": [
+    {
+     "style": "type",
+     "variant": "terminal",
+     "lines": [
+      [
+       "② ",
+       {
+        "t": "エラー全文",
+        "hl": true
+       }
+      ],
+      [
+       "要約せず貼る"
+      ]
+     ],
+     "top": 440,
+     "size": 60
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "APIキーや個人情報は消してから"
+      ]
+     ],
+     "at": 1.3
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/e5.mp4",
+   "dur": 3.4,
+   "cut": "punch",
+   "texts": [
+    {
+     "style": "type",
+     "variant": "terminal",
+     "lines": [
+      [
+       "③ ",
+       {
+        "t": "期待と実際",
+        "hl": true
+       }
+      ],
+      [
+       "試したことも"
+      ]
+     ],
+     "top": 440,
+     "size": 60
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "同じ提案の繰り返しが減る"
+      ]
+     ],
+     "at": 1.3
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "bg": "work/e6.mp4",
+   "dur": 4.2,
+   "cut": "punch",
+   "title": [
+    "最初に渡す",
+    {
+     "t": "3つ",
+     "hl": true
+    }
+   ],
+   "items": [
+    [
+     {
+      "t": "環境",
+      "hl": true
+     },
+     "（言語・版・OS）"
+    ],
+    [
+     {
+      "t": "エラー全文",
+      "hl": true
+     }
+    ],
+    [
+     {
+      "t": "期待と実際",
+      "hl": true
+     },
+     "の差"
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/e7.mp4",
+   "dur": 3.0,
+   "cut": "punch",
+   "cta": "comment",
+   "texts": [
+    {
+     "style": "hand",
+     "variant": "white",
+     "lines": [
+      [
+       "ほかに何を",
+       {
+        "t": "渡してる？",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 430,
+     "size": 72
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "コメントで教えて"
+      ]
+     ],
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}
