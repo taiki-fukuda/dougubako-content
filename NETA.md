@@ -67,4 +67,4 @@
 - 確定申告（2026年分）：受付 2027/2/16〜3/15、個人事業者の消費税は 3/31 まで。https://sogyotecho.jp/news/20261203kakuteishinkoku/ → 国税庁の確定申告特集で確認してから書く。
 - 青色申告特別控除の見直し：2027年分から75万・65万・10万の3区分。2026年分は今までどおり。75万円の条件（帳簿の保存方法など）は国税庁で確認する。https://www.freee.co.jp/personal-business/guide/articles/2947/
 - Kimi：7月に Kimi K3 が出た（ムーンショットAI、公開モデル）。https://www.businessinsider.jp/article/2608-insidechina-kimi-change-ai-power-map/ その後 K3.1 Pro が出ているとの記事あり。DeepSeek は V4 系、Qwen は 3.8 系との記事あり。https://gate.ai/zh-tw/blog/best-chinese-ai-models-in-2026-top-6-llms-compared （二次情報。公式で要確認）
-- FutureSearch：https://futuresearch.ai/ ユーザーは「featuresearchAI」と書いており、これのことと見て登録した。違うと言われたら A2 を直す。
+- FutureSearch：https://futuresearch.ai/ ユーザーに確認済み（2026-12-24）。機能と料金は使う日に公式で確認する。
