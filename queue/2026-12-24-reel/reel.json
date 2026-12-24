@@ -1,0 +1,298 @@
+{
+ "bgm": "mixkit-224.mp3",
+ "bgmVol": 0.45,
+ "hand": "kurenaido",
+ "theme": {
+  "accent": "#FFD166",
+  "mark": "#E5484D"
+ },
+ "series": {
+  "text": "在宅エンジニアの夜",
+  "tag": "#01"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "work/c1.mp4",
+   "dur": 2.8,
+   "cut": "none",
+   "zoom": 0.07,
+   "dim": 0.2,
+   "texts": [
+    {
+     "style": "pop",
+     "lines": [
+      [
+       "仕事納め前の夜、"
+      ],
+      [
+       "年明けの自分に"
+      ],
+      [
+       {
+        "t": "メモを残す",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 480,
+     "size": 92
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c2.mp4",
+   "dur": 3.6,
+   "cut": "punch",
+   "dim": 0.25,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "① ",
+       {
+        "t": "次にやること",
+        "hl": true
+       }
+      ],
+      [
+       "を1行だけ"
+      ]
+     ],
+     "top": 420
+    },
+    {
+     "style": "type",
+     "variant": "note",
+     "lines": [
+      [
+       "次：入力チェックの続き"
+      ],
+      [
+       {
+        "t": "まず再現させる",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 760,
+     "size": 52,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c3.mp4",
+   "dur": 3.8,
+   "cut": "whip",
+   "dim": 0.35,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "② ",
+       {
+        "t": "起動のしかた",
+        "hl": true
+       }
+      ],
+      [
+       "READMEに残す"
+      ]
+     ],
+     "top": 420
+    },
+    {
+     "style": "type",
+     "variant": "terminal",
+     "lines": [
+      [
+       "npm ci"
+      ],
+      [
+       "npm run dev"
+      ]
+     ],
+     "top": 760,
+     "size": 56,
+     "at": 0.6
+    }
+   ],
+   "blur": 5
+  },
+  {
+   "type": "clip",
+   "src": "work/c4.mp4",
+   "dur": 3.8,
+   "cut": "flash",
+   "dim": 0.3,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "③ ",
+       {
+        "t": "詰まってる所",
+        "hl": true
+       }
+      ],
+      [
+       "試してダメだった事も"
+      ]
+     ],
+     "top": 420
+    },
+    {
+     "style": "type",
+     "variant": "note",
+     "lines": [
+      [
+       "× キャッシュ削除"
+      ],
+      [
+       "× 版を戻す"
+      ],
+      [
+       {
+        "t": "→ まだ再現する",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 760,
+     "size": 54,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c5.mp4",
+   "dur": 7.0,
+   "cut": "punch",
+   "dim": 0.3,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "④ ",
+       {
+        "t": "手元だけの変更",
+        "hl": true
+       }
+      ],
+      [
+       "退避ブランチに push"
+      ]
+     ],
+     "top": 420
+    },
+    {
+     "style": "type",
+     "variant": "terminal",
+     "lines": [
+      [
+       "git status ",
+       {
+        "t": "# 中身確認",
+        "hl": true
+       }
+      ],
+      [
+       "git switch -c wip/1224"
+      ],
+      [
+       "git add -A"
+      ],
+      [
+       "git commit -m WIP"
+      ],
+      [
+       "git push -u origin HEAD"
+      ]
+     ],
+     "top": 720,
+     "size": 44,
+     "at": 0.2
+    }
+   ],
+   "zoom": 0.05,
+   "blur": 4
+  },
+  {
+   "type": "list",
+   "bg": "work/c6.mp4",
+   "dur": 4.2,
+   "cut": "punch",
+   "title": [
+    "年明けの",
+    {
+     "t": "自分へ",
+     "hl": true
+    }
+   ],
+   "items": [
+    [
+     {
+      "t": "次にやる",
+      "hl": true
+     },
+     "1行"
+    ],
+    [
+     {
+      "t": "起動",
+      "hl": true
+     },
+     "のしかた"
+    ],
+    [
+     {
+      "t": "詰まってる",
+      "hl": true
+     },
+     "所"
+    ],
+    [
+     "変更は",
+     {
+      "t": "push",
+      "hl": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c7.mp4",
+   "dur": 3.0,
+   "cut": "flash",
+   "cta": "save",
+   "texts": [
+    {
+     "style": "pop",
+     "lines": [
+      [
+       "仕事納めの日に"
+      ],
+      [
+       {
+        "t": "見返せる",
+        "hl": true
+       },
+       "ように保存"
+      ]
+     ],
+     "top": 500,
+     "size": 76
+    }
+   ]
+  }
+ ]
+}
