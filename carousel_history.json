@@ -39,5 +39,24 @@
       "https://www.pakutaso.com/20261139306post-58972.html"
     ],
     "topic": "年末のサブスク棚卸し4つ（開発系・AI系）"
+  },
+  {
+    "date": "2026-12-25",
+    "format": "デスク写真に吹き出し",
+    "layouts": [
+      "photo",
+      "callout",
+      "checklist",
+      "callout",
+      "catalog",
+      "cta"
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1762983870490-63e5ba07105b",
+      "https://images.unsplash.com/photo-1710020368733-0cfbc533e07e",
+      "https://images.unsplash.com/photo-1587831990711-23ca6441447b",
+      "https://images.unsplash.com/photo-1646596504587-c3771cf62e81"
+    ],
+    "topic": "27インチモニター、4KとWQHDの決め方"
   }
 ]
