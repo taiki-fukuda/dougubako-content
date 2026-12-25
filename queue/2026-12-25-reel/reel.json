@@ -1,0 +1,264 @@
+{
+ "bgm": "mixkit-267.mp3",
+ "bgmVol": 0.45,
+ "hand": "klee",
+ "theme": {
+  "accent": "#7CF0BD",
+  "mark": "#0E8F6B"
+ },
+ "series": {
+  "text": "フリーランスのお金",
+  "tag": "#01"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "work/c1.mp4",
+   "dur": 2.8,
+   "cut": "none",
+   "zoom": 0.07,
+   "dim": 0.3,
+   "texts": [
+    {
+     "style": "pop",
+     "lines": [
+      [
+       "フリーランスの"
+      ],
+      [
+       {
+        "t": "退職金",
+        "hl": true
+       },
+       "は"
+      ],
+      [
+       "自分で作る"
+      ]
+     ],
+     "top": 460,
+     "size": 96
+    },
+    {
+     "style": "pop",
+     "lines": [
+      [
+       "年内分の手続きは",
+       {
+        "t": "12/28（月）まで",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 1180,
+     "size": 52,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c2.mp4",
+   "dur": 4.6,
+   "cut": "punch",
+   "dim": 0.3,
+   "texts": [
+    {
+     "style": "hand",
+     "variant": "ink",
+     "lines": [
+      [
+       "① 今年の控除なら"
+      ],
+      [
+       "12月中に現金払い"
+      ]
+     ],
+     "top": 390,
+     "size": 72
+    },
+    {
+     "style": "type",
+     "variant": "note",
+     "lines": [
+      [
+       "中小機構の案内は"
+      ],
+      [
+       {
+        "t": "12/28（月）まで",
+        "hl": true
+       }
+      ],
+      [
+       "オンラインは締切済み"
+      ]
+     ],
+     "top": 900,
+     "size": 54,
+     "at": 1.1
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c3.mp4",
+   "dur": 3.6,
+   "cut": "whip",
+   "dim": 0.38,
+   "texts": [
+    {
+     "style": "pop",
+     "lines": [
+      [
+       "② 掛金は"
+      ],
+      [
+       {
+        "t": "全額が所得控除",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 440,
+     "size": 86
+    },
+    {
+     "style": "type",
+     "variant": "note",
+     "lines": [
+      [
+       "掛金は月 1,000円〜7万円"
+      ]
+     ],
+     "top": 820,
+     "size": 50,
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c4.mp4",
+   "dur": 4.6,
+   "cut": "flash",
+   "dim": 0.38,
+   "texts": [
+    {
+     "style": "hand",
+     "variant": "ink",
+     "lines": [
+      [
+       "③ ただし注意"
+      ],
+      [
+       "早くやめると損"
+      ]
+     ],
+     "top": 390,
+     "size": 72
+    },
+    {
+     "style": "type",
+     "variant": "note",
+     "lines": [
+      [
+       "任意解約の場合"
+      ],
+      [
+       "20年未満 → ",
+       {
+        "t": "元本割れ",
+        "hl": true
+       }
+      ],
+      [
+       "12か月未満 → ",
+       {
+        "t": "戻らない",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 900,
+     "size": 52,
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "bg": "work/c5.mp4",
+   "dur": 4.4,
+   "cut": "punch",
+   "title": [
+    "入る前の",
+    {
+     "t": "3つ",
+     "hl": true
+    }
+   ],
+   "items": [
+    [
+     "年内分は",
+     {
+      "t": "12月中に現金",
+      "hl": true
+     }
+    ],
+    [
+     "掛金は",
+     {
+      "t": "全額控除",
+      "hl": true
+     }
+    ],
+    [
+     {
+      "t": "早い解約",
+      "hl": true
+     },
+     "は元本割れ"
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c6.mp4",
+   "dur": 3.6,
+   "cut": "punch",
+   "dim": 0.3,
+   "cta": "comment",
+   "texts": [
+    {
+     "style": "pop",
+     "lines": [
+      [
+       "もう入ってる？"
+      ],
+      [
+       {
+        "t": "コメントで",
+        "hl": true
+       },
+       "教えて"
+      ]
+     ],
+     "top": 450,
+     "size": 86
+    },
+    {
+     "style": "pop",
+     "lines": [
+      [
+       "行く前に窓口へ電話を"
+      ]
+     ],
+     "top": 1180,
+     "size": 52,
+     "at": 0.8
+    }
+   ]
+  }
+ ]
+}
