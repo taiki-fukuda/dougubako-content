@@ -96,5 +96,18 @@
    "18263"
   ],
   "topic": "小規模企業共済、入る前の3つ（年内分は12/28まで）"
+ },
+ {
+  "date": "2026-12-26",
+  "format": "AIスキル紹介（3D映像）",
+  "styles": [
+   "pop",
+   "sub"
+  ],
+  "bgm": "ship_theme.mp3",
+  "clips": [
+   "original-3d"
+  ],
+  "topic": "NVIDIAのAIスキルで東京湾にタイタニック号を招いてみた"
  }
 ]

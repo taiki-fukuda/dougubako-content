@@ -1,0 +1,5 @@
+{
+ "caption": "NVIDIAの最新AIスキルで、東京湾にタイタニック号を招いてみた🚢🗼\n\n動画生成AIじゃなくて、AIにコードを書かせて作った3D映像です。\n\n使ったスキル：nano-code2video\n出した企業：NVIDIA（研究部門のNVlabs）\n公開日：2026年12月19日（日本時間）\n料金：無料（オープンソース）\n\nスキル＝AIに渡す「説明書」みたいなもの。入れておくと、文章で頼むだけで3D映像のコードを書いてくれる。\n\n始め方\n① GitHubで「NVlabs/nanolize」を取得\n② nano-code2video の skill フォルダの中身を、使ってるAIのスキル置き場に入れる\n③ 作りたい映像を文章で頼む\n\nClaude Code、Codex、Cursorなどで使えます（AI本体の料金は別）。\n一発では完成しないので、何度か直してもらってこの形になりました。GPUなしだと8秒の書き出しに約1時間。\n\n次は何をどこに登場させたい？コメントで教えて👇\nあとで試す人は保存どうぞ🔖\n\n3D都市モデル：国土交通省 Project PLATEAU（加工して作成）／© OpenStreetMap contributors／国土地理院ベクトルタイル\n\n#エンジニアの道具箱 #生成AI #AI活用 #ClaudeCode #NVIDIA #3DCG #レインボーブリッジ #フリーランスエンジニア",
+ "video": "reel.mp4",
+ "cover": "cover.jpg"
+}
