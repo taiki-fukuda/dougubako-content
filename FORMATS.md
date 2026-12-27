@@ -37,10 +37,24 @@
 | POV・作業風景 | 字幕だけで淡々と（「在宅エンジニアの朝」など） | sub / type(terminal) |
 | 1分解説 | 問い → 結論 → 理由を3つ → まとめ | label / pop |
 | ビフォーアフター | 散らかった机 → 整えた机（素材が揃う日だけ） | hand(marker) |
+| 連載「DAY 1・2・3」 | 毎回同じ日めくり札の表紙（数字だけ変える）→ 今回の1つを2〜4場面 → 次回予告。`series` の帯に連載名と #番号。使う場面：設定の見直しや勉強テーマを分けて出すとき（本人の体験記録は作らない） | stamp / sub / pop |
+| ◯◯の5段階 | 5つの短い映像で気分が「余裕」→「限界」→小さなオチ。各場面の左上に「段階 1〜5」の札、下に一言。使う場面：環境構築・エラー対応などのあるある（根拠は1社の記事だけなので試し） | stamp / sub |
 
-文字の演出（`reels/src/text.tsx`）：pop（白文字＋黒フチ）、type（キーボードで打つ。note / search / terminal）、hand（手書き。white / ink / marker、手書きの丸囲み）、label（ニュース風の帯）、sub（下の字幕）。
+文字の演出（`reels/src/text.tsx`）：pop（白文字＋黒フチ）、type（キーボードで打つ。note / search / terminal）、hand（手書き。white / ink / marker、手書きの丸囲み）、label（ニュース風の帯）、sub（下の字幕）、stamp（日めくり風の札。lines は [見出し], [数字], [札の下の一言（任意）]。例 [["DAY"],["1"],["通知をまとめる"]]）。
 1本の中で2〜3種類を混ぜ、前日と同じ組み合わせにしない。
 
 ## 調査の記録（週次タスクが上に追記）
 
+- 2026-12-27：リールに「連載 DAY N」「◯◯の5段階」を追加（文字の演出 stamp を追加）。カルーセルは新しい型なし（建前→本音の2枚、AIの年間まとめスクショ、月ラベル振り返りは、根拠が薄いか本人の素材が必要なので外した）。日本のガジェット・デスク系に固有の新しい型は確認できず。根拠は海外記事が中心。
+  - 連載：Meta が Reels の「Series」をテスト中 https://techcrunch.com/2026/06/02/meta-tests-series-for-episodic-reels-on-instagram-and-facebook/ ／型の紹介（運用ツール会社）https://chatfuel.com/blog/instagram-reels-trends-2026-12-01
+  - 5段階：https://later.com/blog/instagram-reels-trends/ （11/13 の項。運用ツール会社）
+  - 仕様：ラベルの無いリアルなAI映像・画像は、新しい人におすすめされない（12月の報道）https://geekout.mattnavarra.com/p/instagram-update-december-2026-ai-label-rule → 写実的なAI生成物を使う投稿はAIラベルを付ける。公式ページは未確認。
+  - 仕様：カルーセルは最大20枚のまま（30枚はテスト中）https://geekout.mattnavarra.com/instagram-updates ／リールは3分を超えると新しい人におすすめされない https://www.comnico.jp/we-love-social/ig-algorithm
+  - 傾向：保存だけでなく「送る（シェア）」も重視される（同じコムニコの記事）。締めの一言は「保存して」だけにせず「同じ悩みの人に送って」も混ぜる。
 - 2026-12-21：ユーザーの画面録画4本から、カルーセルの4つの型（番号つきノート風、吹き出し、雑誌風、カタログ）を追加。
+
+## 素材の検索語メモ
+
+まだ使っていない Mixkit の検索語（2026-12-27 に `reels/tools.py search` で出るのを確認）：calendar、morning-routine、tired、stretching、headphones
+
+追加したBGM：mixkit-443（Serene View）、mixkit-480（Curiosity）（2026-12-27）

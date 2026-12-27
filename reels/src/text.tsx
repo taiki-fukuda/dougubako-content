@@ -6,7 +6,7 @@ import {Easing, interpolate, spring, useCurrentFrame, useVideoConfig} from 'remo
 
 export type Seg = string | {t: string; hl?: boolean};
 export type TextSpec = {
-  style: 'pop' | 'type' | 'hand' | 'label' | 'sub';
+  style: 'pop' | 'type' | 'hand' | 'label' | 'sub' | 'stamp';
   lines: Seg[][];
   at?: number;          // seconds from scene start
   top?: number;         // px from top (default depends on style)
@@ -186,12 +186,35 @@ const Sub: React.FC<{s: TextSpec; th: Theme}> = ({s, th}) => {
   );
 };
 
+// ------------------------------------------------------------ stamp (day / stage card for series and "5 stages")
+// lines[0]: small header ("DAY", "段階")  lines[1]: big number  lines[2] (optional): caption under the card (time etc.)
+const Stamp: React.FC<{s: TextSpec; th: Theme}> = ({s, th}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const size = s.size ?? 150;
+  const p = spring({frame: f - 2, fps, config: {damping: 11, stiffness: 170, mass: .7}});
+  const [head, num, cap] = s.lines.map((l) => l.map(seg));
+  return (
+    <div style={{position: 'absolute', top: s.top ?? 330, left: 70, right: 70, display: 'flex', flexDirection: 'column',
+      alignItems: s.align === 'center' ? 'center' : 'flex-start', gap: 18, fontFamily: SANS, fontWeight: 900}}>
+      <div style={{background: '#fff', borderRadius: 30, overflow: 'hidden', minWidth: size * 1.8, textAlign: 'center', boxShadow: '0 16px 44px rgba(0,0,0,.4)',
+        transformOrigin: 'top center', transform: `perspective(900px) rotateX(${(1 - p) * -80}deg)`, opacity: Math.min(1, p * 2)}}>
+        <div style={{background: th.mark, color: '#fff', fontSize: size * .3, padding: '8px 30px', letterSpacing: 4}}>{head?.map((g) => g.t).join('')}</div>
+        <div style={{color: '#141414', fontSize: size, lineHeight: 1.15, padding: '0 34px 8px'}}>{num?.map((g) => g.t).join('')}</div>
+      </div>
+      {cap && <div style={{background: 'rgba(0,0,0,.66)', color: '#fff', fontSize: size * .3, padding: '8px 22px', borderRadius: 12, whiteSpace: 'nowrap',
+        opacity: interpolate(f, [8, 14], [0, 1], clamp)}}>{cap.map((g, i) => <span key={i} style={{color: g.hl ? th.accent : undefined}}>{g.t}</span>)}</div>}
+    </div>
+  );
+};
+
 export const Text: React.FC<{s: TextSpec; th: Theme; hand: string}> = ({s, th, hand}) => {
   switch (s.style) {
     case 'type': return <Type s={s} th={th} />;
     case 'hand': return <Hand s={s} th={th} font={hand} />;
     case 'label': return <Label s={s} th={th} />;
     case 'sub': return <Sub s={s} th={th} />;
+    case 'stamp': return <Stamp s={s} th={th} />;
     default: return <Pop s={s} th={th} />;
   }
 };
