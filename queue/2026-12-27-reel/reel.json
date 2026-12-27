@@ -1,0 +1,380 @@
+{
+ "bgm": "mixkit-480.mp3",
+ "bgmVol": 0.45,
+ "theme": {
+  "accent": "#FFB84D",
+  "mark": "#D6452F"
+ },
+ "series": {
+  "text": "フリーランスのお金",
+  "tag": "#02"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "work/c1.mp4",
+   "dur": 3.0,
+   "cut": "none",
+   "dim": 0.32,
+   "texts": [
+    {
+     "style": "stamp",
+     "lines": [
+      [
+       "年内分は"
+      ],
+      [
+       "12/31"
+      ],
+      [
+       "支払いの",
+       {
+        "t": "完了まで",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 400,
+     "size": 190,
+     "align": "center"
+    },
+    {
+     "style": "label",
+     "lines": [
+      [
+       "ふるさと納税"
+      ],
+      [
+       "申し込みだけじゃ",
+       {
+        "t": "ダメ",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 1100,
+     "size": 80,
+     "align": "center",
+     "at": 0.3
+    }
+   ],
+   "zoom": 0.07
+  },
+  {
+   "type": "clip",
+   "src": "work/c2.mp4",
+   "dur": 4.2,
+   "cut": "punch",
+   "dim": 0.3,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "いつの寄附？"
+      ],
+      [
+       {
+        "t": "支払った日",
+        "hl": true
+       },
+       "で決まる"
+      ]
+     ],
+     "top": 390,
+     "size": 76,
+     "align": "center",
+     "at": 0
+    },
+    {
+     "style": "type",
+     "variant": "note",
+     "lines": [
+      [
+       "カードや振込の締切は"
+      ],
+      [
+       {
+        "t": "自治体ごとに違う",
+        "hl": true
+       }
+      ],
+      [
+       "早く閉まる所もある"
+      ]
+     ],
+     "top": 920,
+     "size": 52,
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c3.mp4",
+   "dur": 4.4,
+   "cut": "whip",
+   "dim": 0.36,
+   "texts": [
+    {
+     "style": "stamp",
+     "lines": [
+      [
+       "注意"
+      ],
+      [
+       "1"
+      ]
+     ],
+     "top": 370,
+     "size": 130,
+     "align": "center"
+    },
+    {
+     "style": "label",
+     "lines": [
+      [
+       "確定申告する人は"
+      ],
+      [
+       {
+        "t": "ワンストップ",
+        "hl": true
+       },
+       "が使えない"
+      ]
+     ],
+     "top": 720,
+     "size": 68,
+     "align": "center",
+     "at": 0.25
+    },
+    {
+     "style": "type",
+     "variant": "note",
+     "lines": [
+      [
+       "寄附した分は"
+      ],
+      [
+       {
+        "t": "全部まとめて",
+        "hl": true
+       },
+       "申告に入れる"
+      ]
+     ],
+     "top": 1090,
+     "size": 50,
+     "at": 1.1
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c4.mp4",
+   "dur": 4.2,
+   "cut": "flash",
+   "dim": 0.36,
+   "texts": [
+    {
+     "style": "stamp",
+     "lines": [
+      [
+       "注意"
+      ],
+      [
+       "2"
+      ]
+     ],
+     "top": 370,
+     "size": 130,
+     "align": "center"
+    },
+    {
+     "style": "label",
+     "lines": [
+      [
+       "上限は売上じゃなく"
+      ],
+      [
+       {
+        "t": "所得",
+        "hl": true
+       },
+       "などで決まる"
+      ]
+     ],
+     "top": 720,
+     "size": 68,
+     "align": "center",
+     "at": 0.25
+    },
+    {
+     "style": "type",
+     "variant": "note",
+     "lines": [
+      [
+       "超えた分は"
+      ],
+      [
+       {
+        "t": "そのまま自腹",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 1090,
+     "size": 52,
+     "at": 1.1
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c5.mp4",
+   "dur": 3.8,
+   "cut": "whip",
+   "dim": 0.36,
+   "texts": [
+    {
+     "style": "stamp",
+     "lines": [
+      [
+       "注意"
+      ],
+      [
+       "3"
+      ]
+     ],
+     "top": 370,
+     "size": 130,
+     "align": "center"
+    },
+    {
+     "style": "label",
+     "lines": [
+      [
+       "ワンストップの人は"
+      ],
+      [
+       "申請書 ",
+       {
+        "t": "1/10必着",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 720,
+     "size": 68,
+     "align": "center",
+     "at": 0.25
+    },
+    {
+     "style": "type",
+     "variant": "note",
+     "lines": [
+      [
+       "1/10は日曜。"
+      ],
+      [
+       "郵送は",
+       {
+        "t": "早めに",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 1090,
+     "size": 52,
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "bg": "work/c6.mp4",
+   "dur": 3.8,
+   "cut": "punch",
+   "title": [
+    "年内の",
+    {
+     "t": "3つ",
+     "hl": true
+    }
+   ],
+   "items": [
+    [
+     "支払いは",
+     {
+      "t": "12/31まで",
+      "hl": true
+     }
+    ],
+    [
+     "確定申告なら",
+     "寄附を",
+     {
+      "t": "全部入れる",
+      "hl": true
+     }
+    ],
+    [
+     "上限は",
+     {
+      "t": "所得で確認",
+      "hl": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c7.mp4",
+   "dur": 3.2,
+   "cut": "punch",
+   "dim": 0.3,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "寄附する前に"
+      ],
+      [
+       {
+        "t": "保存",
+        "hl": true
+       },
+       "して見返して"
+      ]
+     ],
+     "top": 430,
+     "size": 76,
+     "align": "center",
+     "at": 0
+    },
+    {
+     "style": "type",
+     "variant": "note",
+     "lines": [
+      [
+       "自己負担の"
+      ],
+      [
+       {
+        "t": "2,000円",
+        "hl": true
+       },
+       "はかかる"
+      ]
+     ],
+     "top": 1080,
+     "size": 52,
+     "at": 0.6
+    }
+   ],
+   "cta": "save"
+  }
+ ]
+}
