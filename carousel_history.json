@@ -58,5 +58,24 @@
       "https://images.unsplash.com/photo-1646596504587-c3771cf62e81"
     ],
     "topic": "27インチモニター、4KとWQHDの決め方"
+  },
+  {
+    "date": "2026-12-28",
+    "format": "商品カタログ（マイクの4つの型）",
+    "layouts": [
+      "photo",
+      "catalog",
+      "editorial",
+      "catalog",
+      "compare",
+      "cta"
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1616531770192-6eaea74c2456",
+      "https://www.pakutaso.com/20220354063post-38677.html",
+      "https://images.unsplash.com/photo-1544719576-904e2d01e057",
+      "https://images.unsplash.com/photo-1674219917356-3aac3686e0f4"
+    ],
+    "topic": "会議用マイク、型の選び方"
   }
 ]

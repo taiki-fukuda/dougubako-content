@@ -215,7 +215,7 @@ def compare(c, th, d):
     for i, key in enumerate(("left", "right")):
         side = d[key]
         x = PAD + i * (col_w + gap)
-        good = i == 1
+        good = i == 1 and not d.get("neutral")
         rrect(c, x, top, col_w, hh, 28, th["card"])
         hc = th["accent"] if good else th["fg"]
         rrect(c, x, top, col_w, 110, 28, hc)
