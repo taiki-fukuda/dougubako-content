@@ -143,5 +143,26 @@
    "original-meshi01"
   ],
   "topic": "在宅勤務飯 #1 ふるさと納税のハラミ"
+ },
+ {
+  "date": "2026-12-28",
+  "format": "知らないAIの地図（ランキング型）",
+  "styles": [
+   "type",
+   "label",
+   "sub"
+  ],
+  "bgm": "mixkit-443.mp3",
+  "clips": [
+   "21618",
+   "43259",
+   "41654",
+   "4827",
+   "51625",
+   "21612",
+   "26770",
+   "21607"
+  ],
+  "topic": "ChatGPT以外のAI4つ（Kimi・DeepSeek・Qwen・GLM）"
  }
 ]

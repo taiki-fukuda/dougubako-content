@@ -1,0 +1,405 @@
+{
+ "bgm": "mixkit-443.mp3",
+ "bgmVol": 0.45,
+ "theme": {
+  "accent": "#7FF0D2",
+  "mark": "#2F6BFF"
+ },
+ "series": {
+  "text": "知らないAIの地図",
+  "tag": "4つ"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "work/c1.mp4",
+   "dur": 3.0,
+   "cut": "none",
+   "dim": 0.25,
+   "texts": [
+    {
+     "style": "type",
+     "variant": "search",
+     "lines": [
+      [
+       "ChatGPT以外のAI"
+      ]
+     ],
+     "top": 420,
+     "size": 60
+    },
+    {
+     "style": "label",
+     "lines": [
+      [
+       "いくつ",
+       {
+        "t": "言える？",
+        "hl": true
+       }
+      ],
+      [
+       "地図に4つ足そう"
+      ]
+     ],
+     "top": 660,
+     "size": 86,
+     "align": "center",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c2.mp4",
+   "dur": 3.4,
+   "cut": "punch",
+   "dim": 0.3,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "① ",
+       {
+        "t": "Kimi",
+        "hl": true
+       }
+      ],
+      [
+       "Moonshot AI"
+      ]
+     ],
+     "top": 390,
+     "size": 88,
+     "align": "center",
+     "at": 0
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "コードや",
+       {
+        "t": "作業の代行",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 1150,
+     "size": 54,
+     "at": 0.5
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "に力を入れてる"
+      ]
+     ],
+     "top": 1246,
+     "size": 54,
+     "at": 0.65
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c3.mp4",
+   "dur": 3.4,
+   "cut": "whip",
+   "dim": 0.3,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "② ",
+       {
+        "t": "DeepSeek",
+        "hl": true
+       }
+      ],
+      [
+       "DeepSeek社"
+      ]
+     ],
+     "top": 390,
+     "size": 88,
+     "align": "center",
+     "at": 0
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       {
+        "t": "長い作業",
+        "hl": true
+       },
+       "を自分で進める"
+      ]
+     ],
+     "top": 1150,
+     "size": 54,
+     "at": 0.5
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "方向に強化中"
+      ]
+     ],
+     "top": 1246,
+     "size": 54,
+     "at": 0.65
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c4.mp4",
+   "dur": 3.4,
+   "cut": "flash",
+   "dim": 0.3,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "③ ",
+       {
+        "t": "Qwen",
+        "hl": true
+       }
+      ],
+      [
+       "アリババ"
+      ]
+     ],
+     "top": 390,
+     "size": 88,
+     "align": "center",
+     "at": 0
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       {
+        "t": "公開モデル",
+        "hl": true
+       },
+       "もある"
+      ]
+     ],
+     "top": 1150,
+     "size": 54,
+     "at": 0.5
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "小さめは手元のPCでも"
+      ]
+     ],
+     "top": 1246,
+     "size": 54,
+     "at": 0.65
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c5.mp4",
+   "dur": 3.4,
+   "cut": "whip",
+   "dim": 0.3,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "④ ",
+       {
+        "t": "GLM",
+        "hl": true
+       }
+      ],
+      [
+       "Z.ai"
+      ]
+     ],
+     "top": 390,
+     "size": 88,
+     "align": "center",
+     "at": 0
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       {
+        "t": "長くて複雑",
+        "hl": true
+       },
+       "な"
+      ]
+     ],
+     "top": 1150,
+     "size": 54,
+     "at": 0.5
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "開発タスク向けをうたう"
+      ]
+     ],
+     "top": 1246,
+     "size": 54,
+     "at": 0.65
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c6.mp4",
+   "dur": 4.4,
+   "cut": "punch",
+   "dim": 0.4,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "触る前に"
+      ],
+      [
+       "4つとも",
+       {
+        "t": "中国の会社",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 380,
+     "size": 76,
+     "align": "center",
+     "at": 0
+    },
+    {
+     "style": "type",
+     "variant": "note",
+     "lines": [
+      [
+       "会社のコードや"
+      ],
+      [
+       "個人情報は",
+       {
+        "t": "入れない",
+        "hl": true
+       }
+      ],
+      [
+       {
+        "t": "規約とデータの扱い",
+        "hl": true
+       },
+       "を見る"
+      ]
+     ],
+     "top": 850,
+     "size": 52,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "bg": "work/c7.mp4",
+   "dur": 3.6,
+   "cut": "punch",
+   "title": [
+    "AIの地図に",
+    {
+     "t": "4つ",
+     "hl": true
+    }
+   ],
+   "items": [
+    [
+     {
+      "t": "Kimi",
+      "hl": true
+     },
+     "（Moonshot）"
+    ],
+    [
+     {
+      "t": "DeepSeek",
+      "hl": true
+     }
+    ],
+    [
+     {
+      "t": "Qwen",
+      "hl": true
+     },
+     "（アリババ）"
+    ],
+    [
+     {
+      "t": "GLM",
+      "hl": true
+     },
+     "（Z.ai）"
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/c8.mp4",
+   "dur": 3.0,
+   "cut": "punch",
+   "dim": 0.35,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "触ったこと"
+      ],
+      [
+       "ある？",
+       {
+        "t": "コメントで",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 420,
+     "size": 84,
+     "align": "center",
+     "at": 0
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "気になる1つでもOK"
+      ]
+     ],
+     "top": 1150,
+     "size": 54,
+     "at": 0.6
+    }
+   ],
+   "cta": "comment"
+  }
+ ]
+}
