@@ -11,6 +11,6 @@
 
 ## リール（毎日 19:00）
 
-- `queue/YYYY-MM-DD-reel/post.json` … `{"caption": "...", "video": "reel.mp4"}`、同じフォルダに `reel.mp4`（1080×1920）
+- `queue/YYYY-MM-DD-reel/post.json` … `{"caption": "...", "video": "reel.mp4", "cover": "cover.jpg"}`、同じフォルダに `reel.mp4` と `cover.jpg`（どちらも1080×1920）
 - 作り方は `reels/README.md`、型と守ることは `FORMATS.md`
 - 手動テスト：Run workflow で kind = reel
