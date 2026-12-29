@@ -1,0 +1,304 @@
+{
+ "bgm": "mixkit-257.mp3",
+ "bgmVol": 0.45,
+ "hand": "klee",
+ "theme": {
+  "accent": "#FFE400",
+  "mark": "#E5322D"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "work/t2.mp4",
+   "dur": 3.0,
+   "cut": "none",
+   "zoom": 0.04,
+   "texts": [
+    {
+     "style": "pop",
+     "lines": [
+      [
+       "本体を動かさない"
+      ],
+      [
+       {
+        "t": "玉のマウス",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 1040,
+     "size": 96,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/n1.mp4",
+   "dur": 3.2,
+   "cut": "punch",
+   "dim": 0.2,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "普通のマウスは"
+      ],
+      [
+       "本体を",
+       {
+        "t": "滑らせる",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 380,
+     "size": 76,
+     "at": 0
+    },
+    {
+     "style": "pop",
+     "lines": [
+      [
+       "動かす",
+       {
+        "t": "場所",
+        "hl": true
+       },
+       "がいる"
+      ]
+     ],
+     "top": 1240,
+     "size": 70,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "dur": 3.0,
+   "cut": "whip",
+   "top": {
+    "src": "work/n2.mp4",
+    "label": "普通"
+   },
+   "bottom": {
+    "src": "work/t1.mp4",
+    "label": "玉を回す"
+   }
+  },
+  {
+   "type": "clip",
+   "src": "work/t1.mp4",
+   "dur": 4.0,
+   "cut": "flash",
+   "dim": 0.25,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "玉のマウスは",
+       {
+        "t": "2種類",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 340,
+     "size": 68,
+     "at": 0
+    },
+    {
+     "style": "hand",
+     "lines": [
+      [
+       {
+        "t": "親指",
+        "hl": true
+       },
+       "型"
+      ],
+      [
+       "普通から移りやすい"
+      ]
+     ],
+     "top": 520,
+     "variant": "white",
+     "size": 78,
+     "at": 0.3
+    },
+    {
+     "style": "hand",
+     "lines": [
+      [
+       {
+        "t": "人差し指",
+        "hl": true
+       },
+       "型"
+      ],
+      [
+       "細かく動かしやすい物も"
+      ]
+     ],
+     "top": 1180,
+     "variant": "white",
+     "size": 74,
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/v1.mp4",
+   "dur": 3.2,
+   "cut": "punch",
+   "dim": 0.15,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "もう1つは",
+       {
+        "t": "縦型",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 400,
+     "size": 76,
+     "at": 0
+    },
+    {
+     "style": "pop",
+     "lines": [
+      [
+       "握手に近い"
+      ],
+      [
+       {
+        "t": "手の向き",
+        "hl": true
+       },
+       "で持つ"
+      ]
+     ],
+     "top": 1190,
+     "size": 72,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "bg": "work/n3.mp4",
+   "dur": 4.2,
+   "cut": "whip",
+   "title": [
+    "マウス",
+    {
+     "t": "4タイプ",
+     "hl": true
+    }
+   ],
+   "items": [
+    [
+     "普通：",
+     {
+      "t": "慣れてる",
+      "hl": true
+     }
+    ],
+    [
+     "縦型：",
+     {
+      "t": "手の向き",
+      "hl": true
+     },
+     "を変える"
+    ],
+    [
+     "親指ボール：",
+     {
+      "t": "移りやすい",
+      "hl": true
+     }
+    ],
+    [
+     "人差し指ボール：",
+     {
+      "t": "細かい操作",
+      "hl": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/t2.mp4",
+   "dur": 3.6,
+   "cut": "punch",
+   "dim": 0.3,
+   "cta": "save",
+   "texts": [
+    {
+     "style": "hand",
+     "lines": [
+      [
+       "合う型は"
+      ],
+      [
+       {
+        "t": "手",
+        "hl": true
+       },
+       "と",
+       {
+        "t": "机",
+        "hl": true
+       },
+       "しだい"
+      ]
+     ],
+     "top": 370,
+     "variant": "white",
+     "size": 92,
+     "at": 0
+    },
+    {
+     "style": "label",
+     "lines": [
+      [
+       "保存して",
+       {
+        "t": "店で触って",
+        "hl": true
+       },
+       "みて"
+      ]
+     ],
+     "top": 1140,
+     "size": 56,
+     "align": "center",
+     "at": 0.8
+    },
+    {
+     "style": "label",
+     "lines": [
+      [
+       "痛みが続くなら病院へ"
+      ]
+     ],
+     "top": 1300,
+     "size": 42,
+     "align": "center",
+     "at": 1.2
+    }
+   ]
+  }
+ ]
+}
