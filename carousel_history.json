@@ -77,5 +77,27 @@
       "https://images.unsplash.com/photo-1674219917356-3aac3686e0f4"
     ],
     "topic": "会議用マイク、型の選び方"
+  },
+  {
+    "date": "2026-12-30",
+    "format": "番号つきおすすめ（ノート風）",
+    "layouts": [
+      "photo",
+      "numbered",
+      "editorial",
+      "numbered",
+      "editorial",
+      "checklist",
+      "cta"
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1737233030536-247c1379d82c",
+      "https://images.unsplash.com/photo-1657524433818-938be6f05fab",
+      "https://images.unsplash.com/photo-1612372606404-0ab33e7187ee",
+      "https://images.unsplash.com/photo-1600210491188-be549f084855",
+      "https://images.unsplash.com/photo-1511203466129-824e631920d7",
+      "https://images.unsplash.com/photo-1511362328651-90cc517fbe31"
+    ],
+    "topic": "デスク用の椅子、値段の前に見る4か所"
   }
 ]
