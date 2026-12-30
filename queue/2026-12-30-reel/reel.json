@@ -1,0 +1,338 @@
+{
+ "bgm": "mixkit-445.mp3",
+ "bgmVol": 0.45,
+ "hand": "klee",
+ "theme": {
+  "accent": "#FFE400",
+  "mark": "#D9480F"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "work/s1.mp4",
+   "dur": 2.8,
+   "cut": "none",
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "2027年分の青色申告"
+      ],
+      [
+       "紙で出すと控除は"
+      ],
+      [
+       {
+        "t": "10万円まで",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 350,
+     "size": 92,
+     "at": 0,
+     "align": "center"
+    }
+   ],
+   "zoom": 0.04
+  },
+  {
+   "type": "clip",
+   "src": "work/s2.mp4",
+   "dur": 3.2,
+   "cut": "punch",
+   "texts": [
+    {
+     "style": "type",
+     "lines": [
+      [
+       "青色申告 2027年 変更"
+      ]
+     ],
+     "top": 380,
+     "variant": "search",
+     "size": 54,
+     "at": 0
+    },
+    {
+     "style": "hand",
+     "lines": [
+      [
+       "2027年分から"
+      ],
+      [
+       "控除は最大",
+       {
+        "t": "75万円",
+        "hl": true
+       }
+      ],
+      [
+       "出し方で変わる"
+      ]
+     ],
+     "top": 580,
+     "variant": "ink",
+     "size": 80,
+     "at": 1.2
+    }
+   ],
+   "dim": 0.15
+  },
+  {
+   "type": "clip",
+   "src": "work/s3.mp4",
+   "dur": 3.8,
+   "cut": "whip",
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "確認① 出し方"
+      ]
+     ],
+     "top": 340,
+     "size": 60,
+     "at": 0
+    },
+    {
+     "style": "hand",
+     "lines": [
+      [
+       {
+        "t": "75万・65万",
+        "hl": true
+       }
+      ],
+      [
+       "は e-Taxが前提"
+      ]
+     ],
+     "top": 520,
+     "variant": "white",
+     "size": 92,
+     "at": 0.3
+    },
+    {
+     "style": "label",
+     "lines": [
+      [
+       "紙だと複式簿記でも"
+      ],
+      [
+       {
+        "t": "10万円",
+        "hl": true
+       },
+       "まで"
+      ]
+     ],
+     "top": 1180,
+     "size": 64,
+     "at": 1.4
+    }
+   ],
+   "dim": 0.3
+  },
+  {
+   "type": "clip",
+   "src": "work/s4.mp4",
+   "dur": 4.0,
+   "cut": "flash",
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "確認② 帳簿"
+      ]
+     ],
+     "top": 340,
+     "size": 60,
+     "at": 0
+    },
+    {
+     "style": "hand",
+     "lines": [
+      [
+       "75万円ねらいは"
+      ],
+      [
+       {
+        "t": "1月1日",
+        "hl": true
+       },
+       "の帳簿から"
+      ]
+     ],
+     "top": 520,
+     "variant": "ink",
+     "size": 78,
+     "at": 0.3
+    },
+    {
+     "style": "label",
+     "lines": [
+      [
+       "優良な電子帳簿などと"
+      ],
+      [
+       "届出書が必要"
+      ]
+     ],
+     "top": 1200,
+     "size": 62,
+     "at": 1.5
+    }
+   ],
+   "dim": 0.15
+  },
+  {
+   "type": "clip",
+   "src": "work/s5.mp4",
+   "dur": 4.0,
+   "cut": "punch",
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "確認③ 簡易簿記の人"
+      ]
+     ],
+     "top": 340,
+     "size": 60,
+     "at": 0
+    },
+    {
+     "style": "hand",
+     "lines": [
+      [
+       "2025年の事業収入が"
+      ],
+      [
+       {
+        "t": "1,000万円超",
+        "hl": true
+       },
+       "だと"
+      ]
+     ],
+     "top": 520,
+     "variant": "white",
+     "size": 84,
+     "at": 0.3
+    },
+    {
+     "style": "label",
+     "lines": [
+      [
+       "2027年分の控除は"
+      ],
+      [
+       {
+        "t": "ゼロ",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 1180,
+     "size": 72,
+     "at": 1.5
+    }
+   ],
+   "dim": 0.3
+  },
+  {
+   "type": "list",
+   "bg": "work/s6.mp4",
+   "dur": 4.6,
+   "cut": "whip",
+   "title": [
+    "複式簿記の",
+    {
+     "t": "控除",
+     "hl": true
+    }
+   ],
+   "items": [
+    [
+     "75万：",
+     {
+      "t": "e-Tax＋優良帳簿等",
+      "hl": true
+     }
+    ],
+    [
+     "65万：",
+     {
+      "t": "e-Tax",
+      "hl": true
+     }
+    ],
+    [
+     "10万：",
+     {
+      "t": "紙で提出",
+      "hl": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/s7.mp4",
+   "dur": 3.6,
+   "cut": "punch",
+   "texts": [
+    {
+     "style": "hand",
+     "lines": [
+      [
+       "もう",
+       {
+        "t": "e-Tax",
+        "hl": true
+       }
+      ],
+      [
+       "それとも紙？"
+      ]
+     ],
+     "top": 370,
+     "variant": "white",
+     "size": 92,
+     "at": 0
+    },
+    {
+     "style": "label",
+     "lines": [
+      [
+       "コメントで教えて"
+      ]
+     ],
+     "top": 1150,
+     "size": 60,
+     "align": "center",
+     "at": 0.8
+    },
+    {
+     "style": "label",
+     "lines": [
+      [
+       "個別の判断は税務署・税理士へ"
+      ]
+     ],
+     "top": 1300,
+     "size": 40,
+     "align": "center",
+     "at": 1.2
+    }
+   ],
+   "dim": 0.3,
+   "cta": "comment"
+  }
+ ]
+}
