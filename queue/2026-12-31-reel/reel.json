@@ -1,0 +1,328 @@
+{
+ "bgm": "mixkit-224.mp3",
+ "bgmVol": 0.45,
+ "hand": "yomogi",
+ "theme": {
+  "accent": "#FFD83D",
+  "mark": "#1E6FD9"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "work/d0.mp4",
+   "dur": 2.6,
+   "cut": "none",
+   "dim": 0,
+   "zoom": 0.05,
+   "texts": [
+    {
+     "style": "pop",
+     "lines": [
+      [
+       "部屋が狭い人の"
+      ],
+      [
+       {
+        "t": "筋トレ道具",
+        "hl": true
+       }
+      ],
+      [
+       {
+        "t": "5つ",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 320,
+     "size": 108,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/d1.mp4",
+   "dur": 3.4,
+   "cut": "whip",
+   "dim": 0.15,
+   "zoom": 0.05,
+   "texts": [
+    {
+     "style": "stamp",
+     "lines": [
+      [
+       "道具"
+      ],
+      [
+       "1"
+      ],
+      [
+       "チューブ"
+      ]
+     ],
+     "at": 0
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "引き出しに"
+      ],
+      [
+       {
+        "t": "しまえる",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 1260,
+     "size": 62,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/d2.mp4",
+   "dur": 3.4,
+   "cut": "punch",
+   "dim": 0.15,
+   "zoom": 0.05,
+   "texts": [
+    {
+     "style": "stamp",
+     "lines": [
+      [
+       "道具"
+      ],
+      [
+       "2"
+      ],
+      [
+       "マット"
+      ]
+     ],
+     "at": 0
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "丸めて立てる"
+      ],
+      [
+       "床の",
+       {
+        "t": "傷と音",
+        "hl": true
+       },
+       "の対策に"
+      ]
+     ],
+     "top": 1260,
+     "size": 62,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/d3.mp4",
+   "dur": 3.4,
+   "cut": "flash",
+   "dim": 0.15,
+   "zoom": 0.05,
+   "texts": [
+    {
+     "style": "stamp",
+     "lines": [
+      [
+       "道具"
+      ],
+      [
+       "3"
+      ],
+      [
+       "腹筋ローラー"
+      ]
+     ],
+     "at": 0
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "小さいのに",
+       {
+        "t": "きつめ",
+        "hl": true
+       }
+      ],
+      [
+       "最初は浅めから"
+      ]
+     ],
+     "top": 1260,
+     "size": 62,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/d4.mp4",
+   "dur": 3.4,
+   "cut": "whip",
+   "dim": 0.15,
+   "zoom": 0.05,
+   "texts": [
+    {
+     "style": "stamp",
+     "lines": [
+      [
+       "道具"
+      ],
+      [
+       "4"
+      ],
+      [
+       "可変式ダンベル"
+      ]
+     ],
+     "at": 0
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "1組で",
+       {
+        "t": "重さを変える",
+        "hl": true
+       }
+      ],
+      [
+       "置き台と床も確認"
+      ]
+     ],
+     "top": 1340,
+     "size": 62,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/d5.mp4",
+   "dur": 3.4,
+   "cut": "punch",
+   "dim": 0.05,
+   "zoom": 0.05,
+   "texts": [
+    {
+     "style": "stamp",
+     "lines": [
+      [
+       "道具"
+      ],
+      [
+       "5"
+      ],
+      [
+       "懸垂バー"
+      ]
+     ],
+     "at": 0
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       {
+        "t": "耐荷重と取り付け場所",
+        "hl": true
+       }
+      ],
+      [
+       "買う前に確認"
+      ]
+     ],
+     "top": 1260,
+     "size": 62,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "bg": "work/d1.mp4",
+   "dur": 4.4,
+   "cut": "whip",
+   "title": [
+    "しまいやすい",
+    {
+     "t": "順",
+     "hl": true
+    }
+   ],
+   "items": [
+    [
+     "チューブ"
+    ],
+    [
+     "マット"
+    ],
+    [
+     "腹筋ローラー"
+    ],
+    [
+     "可変式ダンベル"
+    ],
+    [
+     "懸垂バー"
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/d2.mp4",
+   "dur": 3.2,
+   "cut": "punch",
+   "dim": 0.35,
+   "zoom": 0.05,
+   "texts": [
+    {
+     "style": "pop",
+     "lines": [
+      [
+       "まずは"
+      ],
+      [
+       {
+        "t": "1と2",
+        "hl": true
+       },
+       "から"
+      ]
+     ],
+     "top": 360,
+     "size": 100,
+     "at": 0
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "保存して、在宅の人にも送って"
+      ]
+     ],
+     "top": 1280,
+     "size": 54,
+     "at": 0.5
+    }
+   ],
+   "cta": "save"
+  }
+ ]
+}
