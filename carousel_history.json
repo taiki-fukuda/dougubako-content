@@ -99,5 +99,26 @@
       "https://images.unsplash.com/photo-1511362328651-90cc517fbe31"
     ],
     "topic": "デスク用の椅子、値段の前に見る4か所"
+  },
+  {
+    "date": "2027-01-01",
+    "format": "雑誌風ポイント解説",
+    "layouts": [
+      "photo",
+      "editorial",
+      "compare",
+      "editorial",
+      "callout",
+      "editorial",
+      "cta"
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1638803782506-d975a6809f43",
+      "https://images.unsplash.com/photo-1555679792-6783ef0bbf61",
+      "https://images.unsplash.com/photo-1556196148-1fb724238998",
+      "https://images.unsplash.com/photo-1533379007656-3a10925da2e2",
+      "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46"
+    ],
+    "topic": "イヤホン、集中用と会議用の選び方"
   }
 ]
