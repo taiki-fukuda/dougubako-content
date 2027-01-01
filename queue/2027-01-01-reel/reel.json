@@ -1,0 +1,258 @@
+{
+ "bgm": "mixkit-260.mp3",
+ "bgmVol": 0.45,
+ "hand": "klee",
+ "theme": {
+  "accent": "#FFE400",
+  "mark": "#0F9D74"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "work/n0.mp4",
+   "dur": 2.6,
+   "cut": "none",
+   "dim": 0,
+   "zoom": 0.05,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "エンジニアが見る"
+      ],
+      [
+       {
+        "t": "ITニュース3つ",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 420,
+     "at": 0,
+     "size": 104
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/n1.mp4",
+   "dur": 2.8,
+   "cut": "flash",
+   "dim": 0.1,
+   "zoom": 0.05,
+   "texts": [
+    {
+     "style": "type",
+     "variant": "terminal",
+     "lines": [
+      [
+       "朝の5分、どこ見る？"
+      ]
+     ],
+     "top": 360,
+     "size": 54,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/n2.mp4",
+   "dur": 3.9,
+   "cut": "whip",
+   "dim": 0.2,
+   "zoom": 0.05,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "① ",
+       {
+        "t": "Publickey",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 330,
+     "at": 0
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "開発や",
+       {
+        "t": "クラウド",
+        "hl": true
+       }
+      ],
+      [
+       "の動きを追うなら"
+      ]
+     ],
+     "top": 1260,
+     "size": 62,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/n3.mp4",
+   "dur": 3.9,
+   "cut": "punch",
+   "dim": 0.2,
+   "zoom": 0.05,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "② ",
+       {
+        "t": "ITmedia NEWS",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 330,
+     "at": 0
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "IT業界のニュースを"
+      ],
+      [
+       {
+        "t": "ひと通り",
+        "hl": true
+       },
+       "知りたいなら"
+      ]
+     ],
+     "top": 1260,
+     "size": 62,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/n4.mp4",
+   "dur": 3.9,
+   "cut": "whip",
+   "dim": 0.2,
+   "zoom": 0.05,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "③ ",
+       {
+        "t": "GIGAZINE",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 330,
+     "at": 0
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "IT以外も"
+      ],
+      [
+       {
+        "t": "幅広く",
+        "hl": true
+       },
+       "読みたいなら"
+      ]
+     ],
+     "top": 1260,
+     "size": 62,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "bg": "work/n5.mp4",
+   "dur": 4.2,
+   "cut": "punch",
+   "title": [
+    "迷ったら",
+    {
+     "t": "これ",
+     "hl": true
+    }
+   ],
+   "items": [
+    [
+     "開発寄り → ",
+     {
+      "t": "Publickey",
+      "hl": true
+     }
+    ],
+    [
+     "業界全般 → ",
+     {
+      "t": "ITmedia",
+      "hl": true
+     }
+    ],
+    [
+     "雑食 → ",
+     {
+      "t": "GIGAZINE",
+      "hl": true
+     }
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "work/n6.mp4",
+   "dur": 3.2,
+   "cut": "punch",
+   "dim": 0.25,
+   "zoom": 0.05,
+   "texts": [
+    {
+     "style": "label",
+     "lines": [
+      [
+       "あなたは",
+       {
+        "t": "どこ見てる？",
+        "hl": true
+       }
+      ]
+     ],
+     "top": 330,
+     "at": 0
+    },
+    {
+     "style": "sub",
+     "lines": [
+      [
+       "コメントで教えて"
+      ]
+     ],
+     "top": 1260,
+     "size": 62,
+     "at": 0.3
+    }
+   ],
+   "cta": "comment"
+  }
+ ]
+}
